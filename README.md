@@ -64,4 +64,4 @@ graph TD
 
 ## Acknowledgements
 
-I must deeply thank my colleague P. Ferreira for having contributed in large part to the structure of this pipeline.
+I must deeply thank [Dr. P. Ferreira](https://github.com/pi-ferreira) for having contributed in large part to the structure of this pipeline and for his support throughout.
